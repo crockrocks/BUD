@@ -23,4 +23,15 @@ Welcome to BUD, your AI companion that's always there for you! Whether you need 
 ## Getting Started
 To get started with BUD, simply [download](https://drive.google.com/file/d/1wfNMa46LAt0QKpzMUpB5grspRBdPck3v/view?usp=sharing) and install the application. Follow the on-screen instructions to set up your preferences and start interacting with your favorite characters.
 
-Currently research is being pursued on emtional LLMs to make it better.
+Currently research is being pursued on emotional LLMs to make it better.
+
+## What's in this repo
+
+| Folder | What it is |
+|---|---|
+| `lib/` | The Flutter app (Android, iOS, desktop) |
+| `backend/character_model/` | Flask service that role-plays each character from example dialogues (Google App Engine) |
+| `backend/emotional_model/` | Flask service for the emotion-aware companion |
+| `website/` | React web version with Firebase sign-in and a personality questionnaire (see [website/README.md](website/README.md)) |
+
+BUD was my first project: a Flutter app and two Python backends, later followed by a web version.
